@@ -22,7 +22,8 @@ typedef struct {int x, y;} coordinates;
 //d --> right--> 1
 //a --> left--> 2
 //w --> up--> 3
-//z --> down--> 4
+//s --> down--> 4
+//or using arrow keys...
 //key not pressed OR other keys pressed --> 0 
 int getKeyDir(){
     int key;
@@ -291,14 +292,14 @@ int main(){
         }
         
         //increasing the speed as the game increases...
-        if (totalGames>5)
-            delay=175;
-        else if (totalGames>10)
-            delay=150;
-        else if (totalGames>15)
-            delay = 125;
-        else if (totalGames>20)
+        if (totalGames>20)
             delay=100;
+        else if (totalGames>15)
+            delay=125;
+        else if (totalGames>10)
+            delay = 150;
+        else if (totalGames>5)
+            delay=175;
     }
 
     printf("\033[%d;1H", ROW+6); //last line
